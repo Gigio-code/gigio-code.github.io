@@ -1,0 +1,22 @@
+.panel-actions .ghost-button { color:var(--cream); min-width:44px; min-height:44px }
+.page-hero[data-astro-cid-s5hxusys] h1 { justify-self:center; text-align:center }
+#contenuto .lesson-intro { min-height:0; padding-block:clamp(2rem,6vw,4rem) 2rem }
+.lesson-intro .hero-simboli { opacity:.65; gap:.75rem; margin-bottom:1.2rem }
+.lesson-intro .hero-simboli .hs { font-size:1.5rem }
+.year-main .year-entry { margin-top:1.25rem }
+.year-lists ul { display:block; list-style:disc; padding-left:1.2rem }
+.year-lists ul li { border:0; padding:.25rem 0; border-radius:0 }
+.year-lists li::marker { color:var(--accent) }
+.year-lists a, .podcast-player a, .privacy a { color:var(--cream); text-decoration:underline; text-underline-offset:.2em }
+.year-lists a:hover, .podcast-player a:hover { color:var(--accent) }
+.podcast-player { display:grid; gap:1rem; justify-items:start; min-width:0 }
+.podcast-player iframe { border:0; border-radius:12px }
+.care-note { border-left:2px solid var(--accent); padding:1rem 1.25rem; margin-block:2rem; max-width:65ch; line-height:1.6 }
+.co-gallery { align-items:start }
+.co-img-card summary { cursor:pointer; font-size:1.18rem; color:var(--cream); padding-block:.45rem }
+.co-img-card[open] summary { margin-bottom:.8rem }
+.co-img-card summary .co-simbolo { display:inline; margin-right:.35em; font-size:1.25em }
+:focus-visible { outline:2px solid var(--cream); outline-offset:3px }
+.scene { max-width:65ch; border-block:1px solid var(--line); padding-block:1.4rem; display:grid; gap:.65rem; line-height:1.65 }
+.scene a { justify-self:start }
+.year-card--rich .year-lists { padding-left:18px }
