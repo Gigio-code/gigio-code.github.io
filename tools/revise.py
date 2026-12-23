@@ -157,5 +157,5 @@ document.getElementById('load-podcast').addEventListener('click', function () {
         s=s.replace('</head>','<link rel="stylesheet" href="/lettura.css"></head>')
     path.write_text(s)
 for js in (root/'_astro').glob('QuestionDeck.*.js'):
-    s=js.read_text().replace('a.dataset.showAiPopup="true"','a.dataset.showAiPopup=String(window.matchMedia("(min-width: 901px) and (hover: hover)").matches)')
+    s=js.read_text().replace('href:"/filosofia"','href:"/la-domanda/credere-non-credere-cercare/"').replace('a.dataset.showAiPopup="true"','a.dataset.showAiPopup=String(window.matchMedia("(min-width: 901px) and (hover: hover)").matches)')
     js.write_text(s)
